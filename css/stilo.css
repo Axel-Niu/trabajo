@@ -1,0 +1,46 @@
+.padre{
+    margin: 5px;
+    padding: 7px;
+    background-color: rgb(114, 187, 162);
+    display: grid;
+    grid-gap: 4px;
+    height: 680px;
+    grid-template-columns:1fr 1fr 1fr 1fr ;
+    grid-template-rows:1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr ;
+}
+h1{
+    text-align: center;
+}
+.c1{
+    background-color: rgb(114, 134, 162);
+    grid-column:1/5 ;
+    grid-row:1/2 ;
+}
+.c2{
+    background-color: rgb(249, 250, 249);
+    grid-column: 1/5;
+    grid-row: 2/3;
+}
+.c3{
+    background-color: rgb(252, 250, 247);
+    grid-column: 1/5;
+    grid-row: 3/7;
+    z-index: 1;
+}
+.c4{
+    background-color: rgb(250, 249, 248);
+    grid-column: 1/5;
+    grid-row: 7/8;
+    
+}
+.c5{
+    background-color: rgb(76, 165, 146);
+    grid-column: 1/5;
+    grid-row: 8/9;
+    height: 80px;
+}
+.boton{
+    position: relative;
+    text-align: center;
+    margin-top: 25px;
+}
